@@ -1,0 +1,1 @@
+This repository is like a journel for me. As part of the Software construction 1 course in HAW Hamburg, I solve and struture varius problems using C langauge. It is not my first time using the langauge but it is my first time keeping these codes in a git repository. 
